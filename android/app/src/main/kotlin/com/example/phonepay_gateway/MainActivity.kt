@@ -1,4 +1,4 @@
-package com.indiana.globalteachers.indianaglobal
+package com.indianaglobalteachers.indianaglobal
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 
